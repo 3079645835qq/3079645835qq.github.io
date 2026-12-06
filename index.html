@@ -4,35 +4,30 @@
     <meta charset="UTF-8">
     <title>苍野录 - 千里江山</title>
     <style>
-        /* 强制锁定整个屏幕，不留任何白边 */
+        /* 最暴力、最直接的背景铺满法 */
         html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
+            margin: 0 !important;
+            padding: 0 !important;
             background-color: #e8ede1;
             background-image: linear-gradient(180deg, #e8ede1 0%, #d5e0cf 100%);
             background-attachment: fixed;
-            background-repeat: no-repeat;
-            background-size: cover; /* 让背景像一张大网铺满全屏 */
+            width: 100%;
+            height: 100%;
         }
 
-        /* 使用弹性布局，让所有内容完美居中 */
         body {
             font-family: "KaiTi", "STKaiti", "SimSun", serif;
             color: #333;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start; /* 从上往下排 */
-            padding-top: 50px; /* 给顶部留点空间，防止标题被切掉 */
+            text-align: center; /* 基础居中 */
+            padding-top: 40px;  /* 顶部留白 */
+            padding-bottom: 40px; /* 底部留白 */
             box-sizing: border-box;
         }
 
         h1 {
             color: #1a3b36;
-            font-size: 54px;
-            letter-spacing: 12px;
+            font-size: 48px; /* 稍微改小一点点 */
+            letter-spacing: 10px;
             margin: 0 0 10px 0;
             text-shadow: 1px 1px 2px rgba(255,255,255,0.5);
         }
@@ -41,14 +36,14 @@
             color: #5a6e5d;
             font-size: 20px;
             letter-spacing: 4px;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
         }
 
         /* 画框容器 */
         .image-container {
             display: inline-block;
             background-color: #f4f1e6;
-            padding: 15px;
+            padding: 12px; /* 画框稍微变薄一点 */
             border: 2px solid #2c5e56;
             box-shadow: 0 10px 25px rgba(44, 94, 86, 0.2);
             transition: all 0.4s ease;
@@ -59,9 +54,10 @@
             box-shadow: 0 15px 35px rgba(44, 94, 86, 0.4);
         }
 
+        /* 图片缩小一点，保证上下内容都在屏幕内 */
         .guide-img {
             width: 100%;
-            max-width: 450px;
+            max-width: 380px; /* 从450缩小到380 */
             display: block;
             border: 1px solid #c2b59b;
             cursor: pointer;
@@ -70,17 +66,16 @@
         .hint {
             font-size: 18px;
             color: #5a6e5d;
-            margin-top: 35px;
+            margin-top: 25px;
             letter-spacing: 3px;
         }
         
         .seal {
             display: inline-block;
-            margin-top: 20px;
-            margin-bottom: 50px;
-            width: 40px;
-            height: 40px;
-            line-height: 40px;
+            margin-top: 15px;
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
             background-color: #b33939;
             color: #fff;
             font-size: 14px;
