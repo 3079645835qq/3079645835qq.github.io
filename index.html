@@ -2,53 +2,94 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>我的个人网站</title>
+    <title>苍野录 - 千里江山</title>
     <style>
+        /* 模拟绢本/宣纸的青绿底色 */
         body {
-            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
-            background-color: #f7f9fc;
+            font-family: "KaiTi", "STKaiti", "SimSun", serif;
+            background-color: #e8ede1; /* 淡青绿底色 */
+            background-image: linear-gradient(180deg, #e8ede1 0%, #d5e0cf 100%);
             color: #333;
             text-align: center;
-            padding-top: 150px;
+            padding-top: 60px;
             margin: 0;
+            min-height: 100vh;
         }
+
+        /* 标题：石青/墨绿色，稳重不发光 */
         h1 {
-            color: #1a73e8;
-            font-size: 36px;
+            color: #1a3b36; /* 深墨绿 */
+            font-size: 54px;
+            letter-spacing: 12px;
             margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.5); /* 轻微浮雕感 */
         }
-        p {
-            font-size: 18px;
-            color: #666;
+
+        .author {
+            color: #5a6e5d; /* 黛绿 */
+            font-size: 20px;
+            letter-spacing: 4px;
             margin-bottom: 40px;
         }
-        .box {
-            background: white;
-            width: 60%;
-            margin: 0 auto;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-        .btn {
+
+        /* 画框容器，模拟传统卷轴装裱 */
+        .image-container {
             display: inline-block;
-            padding: 12px 24px;
-            background-color: #1a73e8;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            font-size: 18px;
+            background-color: #f4f1e6; /* 绢绫的颜色 */
+            padding: 15px;
+            border: 2px solid #2c5e56; /* 深青色外框 */
+            box-shadow: 0 10px 25px rgba(44, 94, 86, 0.2); /* 青灰色阴影 */
+            transition: all 0.4s ease;
         }
-        .btn:hover {
-            background-color: #1557b0;
+
+        .image-container:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 35px rgba(44, 94, 86, 0.4);
+        }
+
+        .guide-img {
+            width: 100%;
+            max-width: 450px;
+            display: block;
+            border: 1px solid #c2b59b; /* 画心内框 */
+            cursor: pointer;
+        }
+
+        /* 底部的引导文字 */
+        .hint {
+            font-size: 18px;
+            color: #5a6e5d;
+            margin-top: 35px;
+            letter-spacing: 3px;
+        }
+        
+        /* 加一个印章效果的装饰 */
+        .seal {
+            display: inline-block;
+            margin-top: 20px;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            background-color: #b33939;
+            color: #fff;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 4px;
+            opacity: 0.8;
         }
     </style>
 </head>
 <body>
-    <div class="box">
-        <h1>欢迎来到我的个人网站</h1>
-        <p>这里将用来展示我的理论和小说推荐</p>
-        <a href="novel.html" class="btn">进入小说阅读区</a>
-    </div>
+    <h1>苍野录</h1>
+    <div class="author">杨科 著</div>
+    
+    <a href="novel.html">
+        <div class="image-container">
+            <img src="elephant.jpg" class="guide-img" alt="进入小说阅读区">
+        </div>
+    </a>
+    
+    <div class="hint">点击画卷，步入苍野</div>
+    <div class="seal">杨</div>
 </body>
 </html>
